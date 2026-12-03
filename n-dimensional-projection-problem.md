@@ -77,6 +77,34 @@ admit the network exists.
 the artifact for the structure, and a reason to keep hubs and typed relations maintained,
 since they are the only recoveries available.
 
+## What this means for "search my documents or summarize them?"
+
+Asked whether to search a corpus or summarize it, this concept is the answer that gets
+missed, because it rejects the framing. Both options assume the unit being searched or
+summarized is a **serial document** — and on this account that assumption is the actual
+bottleneck, upstream of retrieval.
+
+- **Searching** returns passages in the order they were written, not the order the argument
+  needs. A search over a serial projection cannot return the *shape* of a concept structure,
+  because the shape is not in the file — it is in the reader's head, reconstructing links
+  from prose. This is why [Growing Mountain of Research](growing-mountain-of-research.md)'s selection problem is not fully
+  solved by better retrieval: selection across documents is easier than selection *within*
+  an argument.
+- **Summarizing** compresses the projection, not the structure. A summary of a serial text
+  is a shorter serial text; the n-dimensional relations survive only if the summarizer
+  happens to name them. Summaries that preserve links — a hub, a typed
+  [relation](typed-links.md) block, a filed answer — are doing something
+  different from compression, and that difference is the whole point.
+- **Neither is the third option.** The question worth asking is whether the *notation*
+  can represent the structure at all. If it cannot, better search over a lossy projection
+  and better summaries of it both return lossy results. → [Symbol Structuring](symbol-structuring.md),
+  [Associative Indexing](associative-indexing.md)
+
+So the honest answer to "search or summarize" is: **search to find an entry point,
+summarize-to-link to accumulate, and neither if the medium cannot hold the structure.**
+That third clause is Engelbart's contribution and the one a document-level framing of the
+question cannot see.
+
 ## Criticisms and limits
 
 - **The dimension count is rhetorical.** "n-dimensional" is not measured; it gestures at

@@ -3,7 +3,7 @@ type: concept
 title: Typed Links
 aliases: [typed links, phase relations, link types, relation types]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-12-03
 status: growing
 tags: [concept/augmentation, concept/pkm]
 confidence: medium
@@ -111,3 +111,4 @@ vocabulary extension and should go through Schema Proposals rather than be slipp
 - **derives-from** [Associative Indexing](associative-indexing.md) — Bush's trails are the untyped ancestor
 - **supports** [Knowledge Compounding](knowledge-compounding.md) — typed relations accumulate more than bare ones
 - **contrasts** [N-Dimensional Projection Problem](n-dimensional-projection-problem.md) — typing recovers some of what serial prose loses
+- **contrasts** ECS Relationships — game engines solved "named typed edges" by packing pairs into component ids; this vault solves it with a written eleven-type vocabulary — same problem, opposite media *(inference)*

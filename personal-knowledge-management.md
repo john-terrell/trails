@@ -90,6 +90,16 @@ real evidence — and it is why this vault's collaborative ingest mode (discuss 
 writing) is a correct allocation rather than a preference. See
 [Repetitive vs Creative Thought](repetitive-vs-creative-thought.md).
 
+**Three bottlenecks, not two — and the third is the one retrieval misses.** Asked *"is it
+better to search my documents or to summarize them?"*, this corpus's own pages on
+[Symbol Structuring](symbol-structuring.md) and [N-Dimensional Projection Problem](n-dimensional-projection-problem.md) were not surfaced by vector
+search even after being edited to contain those exact words; only BM25 found them. That is a
+measured instance of the point itself — the structure/notation bottleneck is invisible to a
+framing that sees only search versus summary. Engelbart's contribution is that notation caps
+what either can return: *"process structuring limiting symbol structuring, symbol
+structuring limiting concept structuring."* So the answer is search to find an entry point,
+summarize-**into-links** to accumulate, and neither if the medium cannot hold the structure.
+
 **They disagree about the problem, and the pattern doc doesn't notice.** Bush's
 bottleneck is selection: *"The prime action of use is selection, and here we are halting
 indeed"* (§5), with Mendel's genetics *"lost to the world for a generation"* as the

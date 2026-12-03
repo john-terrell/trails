@@ -3,11 +3,11 @@ type: synthesis
 title: Overview
 aliases: [Home, Start here]
 created: 2026-09-26
-updated: 2026-09-27
+updated: 2026-12-03
 status: growing
 tags: [synthesis]
 confidence: medium
-sources: 5
+sources: 28
 ---
 
 # Overview
@@ -29,10 +29,10 @@ being re-derived from raw fragments at every query. The founding document is
 
 ## Current state
 
-**Corpus:** 5 sources · **Wiki:** 16 entities · 27 concepts · 4 topics · 1 answer
-**Health:** 0 lint findings · **Search:** [qmd](qmd.md) indexed, 2 collections
-**Conflicts:** **2 open** (C-003 belief revision, C-004 an independence claim) · 2 resolved → Contradictions
-**Schema:** proposal **#006** pending — no page type for procedures → Schema Proposals
+**Corpus:** 52 sources · **Wiki:** 65 entities · 34 concepts · 10 topics · 3 procedures · 1 answer
+**Health:** 1 lint finding (pre-existing, non-wiki: `apple_notes/` basename ambiguity) · **Search:** [qmd](qmd.md) indexed, 2 collections
+**Conflicts:** 0 open · **5 resolved** (C-003 `resolved-scoped`, C-004 `resolved-by-human`; both delegated; C-005 `resolved-by-human` 2026-11-26, owner ruling direct) → Contradictions
+**Schema:** #001–#006, #009 applied · **#007 rejected** · **#008 deferred** → Schema Proposals
 
 The single-source warning is gone, and something better replaced it: the corpus now
 contains a primary text that **corrects** the document the whole system is built on.
@@ -43,13 +43,55 @@ do now.
 
 ## What the corpus is about
 
-Four topics and **two disjoint roots**: [Augmenting Human Intellect](augmenting-human-intellect.md) with its sub-hubs
-[Personal Knowledge Management](personal-knowledge-management.md) and [Agent Memory](agent-memory.md), and Hardware Provisioning, which
-shares no subject matter with any of them. Five sources — three primary, one anonymous
-secondary account that descends from two of them without knowing they existed, and one
-community runbook.
+Ten topics and **eight disjoint roots**: [Augmenting Human Intellect](augmenting-human-intellect.md) with its sub-hubs
+[Personal Knowledge Management](personal-knowledge-management.md) and [Agent Memory](agent-memory.md), Hardware Provisioning, which
+shares no subject matter with any of them, and — as of the 2026-11-24 batch —
+Retrocomputing and the Career Web, an archive of the owner's computing career: his resume as the
+spine, eighteen web clippings (Wikipedia, Internet Archive, vendor product pages, one US
+Army press release, one OSNews retrospective), his own driver-check script, and the
+school document he supplied. The other six sources are unchanged — three primary, one
+anonymous secondary account that descends from two of them without knowing they existed,
+one community runbook, and, as of 2026-11-24, the first source about the person the
+vault exists for: [Owner self-profile — interview transcript](Sources.md), filed with John Terrell.
 
-**The newest source is a mirror.** [Hindsight is 20/20: Building Agent Memory that Retains, Recalls, and Reflects](Sources.md) describes a production
+**The fourth root is a news event.** [He Cheated at Bingo, Killed Self](Sources.md) — a
+2002 Wired report on the Las Vegas bingo scandal — opened Casino Gaming on 2026-11-28.
+
+**The fifth root is the owner's own table.** Dungeons & Dragons opened the same day on
+[Joren Pike — D&D Beyond character sheet](Sources.md) — his live Joren Pike's Spelljammer campaign (DM Leon) and
+its player character Joren Pike, a hin phantom rogue: a Waterdeep gang spy planted aboard
+a spelljammer. Five Forgotten-Realms-Wiki pages supply the canon it plays against.
+Like the hardware runbook before it, it contradicts nothing, confirms nothing, and shares
+no subject with the rest of the corpus: one news event, one source, and the source itself
+leaves its central facts (how the machines were rigged, what the investigation found) open.
+It is in the vault because the owner clipped it; what it earns is the same thing the runbook
+earned — proof that the schema can hold a domain with no purchase on the rest.
+
+**The sixth root is the owner's stage.** Music Gear opened 2026-11-29 on
+[Modal Support — Replacement Joysticks for Cobalt 8M and Argon 8M (email thread)](Sources.md) — a Modal Support email thread about
+replacing the joysticks of his Modal Argon 8M and Modal Cobalt 8M after a rack fall. It is
+the vault's first source about the owner's musical equipment, its most *executable*
+opening yet (the thread's payload is preserved as
+Replace broken joysticks — Modal Cobalt 8M / Argon 8M, the third procedure), and it repeats the
+Hardware Provisioning pattern: a single vendor thread becomes a domain with a part
+number, a distributor map, and a runbook.
+
+**The seventh root is private.** Medical (hub) — a health-records subwiki under
+AGENTS §4.5 — keeps verbatim records only, is hard-denied from every publishing
+surface, and holds no interpretation unless asked. It is on the map because the map is
+honest about its boundaries, not because its contents travel.
+
+**The eighth root is the machinery under the owner's engine.** Game Engine Internals
+opened 2026-12-03 on a five-clipping batch: four entries of Sander Mertens'
+"Building an ECS" series — the design of Flecs, covering archetype storage, 64-bit id
+bit-packing, and entity relationships — plus a community walkthrough of
+Bevy's render pipeline. It shares entities with Retrocomputing and the Career Web (Bevy,
+the owner's BevyEarth/BevyStars project cards) but not its archive logic: this is
+living technical reference, and it produced the batch's best surprise — ECS relationships
+(ECS Relationships) turn named, typed edges into packed integers, which is the same
+modeling move the vault made in prose with [Typed Links](typed-links.md).
+
+**The hindsight mirror.** [Hindsight is 20/20: Building Agent Memory that Retains, Recalls, and Reflects](Sources.md) describes a production
 agent-memory system that converges with this vault on its deepest principle — provenance
 must be structural, not incidental ([Epistemic Separation](epistemic-separation.md)) — and diverges sharply on the
 one question that matters most: whether belief revision should be automatic or
@@ -134,10 +176,11 @@ thought. Everything in Hardware Provisioning rests on one undated, single-witnes
 document, and it is the vault's first domain whose pages go wrong on a schedule as upstream
 versions move.
 
-**How firmly to hold this.** Better than a day ago, and worse in a new way. Five sources:
+**How firmly to hold this.** Better than a day ago, and worse in a new way. Six sources:
 three primary, one of which reports lived experience rather than a proposal; one anonymous
 secondary account already adjudicated wrong on two claims; and one procedural runbook
-verified by nobody but its author. But: no experiment is reported anywhere in the corpus; Engelbart's most vivid material (§III.B) is **fiction** by his own
+verified by nobody but its author. Plus one first-person self-attestation, verified by
+nobody but the owner's own word — the same standard the runbook gets. But: no experiment is reported anywhere in the corpus; Engelbart's most vivid material (§III.B) is **fiction** by his own
 declaration, and its *"ten times as effective"* figure is invented illustration, not data;
 [Typed Links](typed-links.md) was adopted on qualitative evidence with no numbers attached; and the vault
 satisfies neither of Engelbart's two minimal measurement requirements — knowing *when*
@@ -145,9 +188,22 @@ something improved, and being able to *compare* two competing changes. The patte
 self-serving error also stands as a warning about its whole class: confident, plausible,
 uncorroborated.
 
+**The 2026 news thread has arrived.** [#general — Slack transcript (AlphaPixel, 2026-11-20 → 25)](Sources.md) — the owner's
+#general channel, captured 2026-11-26 — is the first source to carry the week's news
+rather than the owner's archive: on 2026-11-20 a link shared in the channel points at
+[Scientific American's](https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/)
+report that Levent Alpöge of Anthropic proved the Riemann Hypothesis
+"working with Claude," the Lean-coded proof verified by independent experts — "a year
+in which AI's mathematical capabilities ascended from unreliable college student to a
+superhuman force." The article is cited from a live fetch (2026-11-27), not archived;
+clip it and its "almost certainly true" follow-up to make the thread primary-sourced
+(→ Open Questions). The rest of the capture is the owner's week: launch-week
+Grand Theft Auto VI ("Can't chat…GTA 6."), a small-town arson story, a repair part from China.
+
 ## How to navigate
 
 - **Index** — the full catalog, grouped by type, with a status board
+- **John Terrell** — who owns this vault; the owner's self-profile, owner-attested
 - **[Augmenting Human Intellect](augmenting-human-intellect.md)** — the root hub; the best entry point
 - **[Personal Knowledge Management](personal-knowledge-management.md)** — the knowledge-base sub-hub
 - **[Agent Memory](agent-memory.md)** — persistent memory for agents; where Hindsight sits

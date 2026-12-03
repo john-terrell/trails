@@ -2,7 +2,7 @@
 type: synthesis
 title: Glossary
 created: 2026-09-26
-updated: 2026-09-27
+updated: 2026-12-03
 status: growing
 tags: [synthesis]
 confidence: high
@@ -15,6 +15,7 @@ One-line definitions of terms used in this wiki, each linking to its concept pag
 Alphabetical. Kept short by design — the concept page holds the real explanation.
 
 - **Agent memory** — persistent memory for an LLM agent across sessions — retain, recall, reflect → [Agent Memory](agent-memory.md)
+- **Archetype (ECS)** — the storage record for one unique component-set; every entity with that set, in contiguous per-component columns → ECS Archetype
 - **Associative indexing** — Bush's mechanism: tie items to each other rather than filing each in one place; the link is the unit of knowledge → [Associative Indexing](associative-indexing.md)
 - **Associative trail** — a named, replayable, shareable path between items; Bush's term for what a link graph preserves → [Associative Indexing](associative-indexing.md)
 - **Augmentation means** — the four components of [H-LAM/T](h-lam-t.md) — Language, Artifacts, Methodology, Training → [H-LAM/T](h-lam-t.md)
@@ -26,12 +27,17 @@ Alphabetical. Kept short by design — the concept page holds the real explanati
 - **Boot order (`boot_targets`)** — the mutable U-Boot variable listing which devices get asked to boot, and in what order → Boot Order Environment Variable
 - **Bootloader-only image** — a raw ~32 MiB image containing just the boot stages at fixed sector offsets, no filesystem → eMMC Bootloader Staging
 - **CARA** — Coherent Adaptive Reasoning Agents — the component implementing `reflect` in [Hindsight](hindsight.md) → [Hindsight](hindsight.md)
+- **Card minder** — an electronic bingo helper that tracks the called numbers so a player can play more cards at once, off computer-generated cards instead of paper; the product at the center of the 2002 Keeton rig → GameTech International
 - **Compile** — to integrate a source into existing wiki pages at ingest time, rather than deferring the work to query time → [LLM Wiki Pattern](llm-wiki-pattern.md)
 - **Contested** — page status meaning an unresolved contradiction exists between sources → Contradictions
 - **Disposition parameter** — a configured trait (skepticism, literalism, empathy) shaping how an agent reasons → [Disposition Parameters](disposition-parameters.md)
 - **eMMC** — soldered flash on an SBC; the device the SoC's ROM trusts, and therefore where boot stages must live → eMMC Bootloader Staging
 - **Epistemic separation** — keeping evidence, synthesis and belief in structurally distinct stores → [Epistemic Separation](epistemic-separation.md)
+- **Entity Component System (ECS)** — game/sim architecture: entities are ids, components are data, an entity's type is its component set; behavior runs as queries → Entity Component System (ECS)
+- **Entity pair (ECS)** — a relationship packed into one component id: relation + target entity → ECS Relationships
+- **Exclusive relationship (ECS)** — a relationship allowing one instance per entity; adding a new one atomically replaces the old → ECS Relationships
 - **Extlinux (`extlinux.conf`)** — the text file U-Boot reads to find kernel, initrd, device tree and root partition → Extlinux Boot Configuration
+- **Generation count (ECS)** — a counter riding in an entity id that increments on delete, so stale references to recycled ids fail an `is_alive` check → ECS Entity Identifier
 - **Glossary** — this page; one-line definitions linking to concept pages
 - **Growing mountain of research** — Bush's name for output growing faster than the means of consulting it → [Growing Mountain of Research](growing-mountain-of-research.md)
 - **H-LAM/T** — *Human using Language, Artifacts, Methodology, in which he is Trained* — the system, not the person, is the unit of analysis → [H-LAM/T](h-lam-t.md)
@@ -57,7 +63,9 @@ Alphabetical. Kept short by design — the concept page holds the real explanati
 - **RAG** — retrieval-augmented generation: retrieve chunks at query time and generate from them; no persistent synthesis → [Retrieval-Augmented Generation](retrieval-augmented-generation.md)
 - **Raw layer** — the immutable source-of-truth directory; read by the agent, never modified → AGENTS §1
 - **Regenerative feature** — augmenting the people doing the augmenting, so each gain funds the next → [Regenerative Feature](regenerative-feature.md)
+- **Render graph (Bevy)** — a directed cyclic graph of nodes that set up wgpu passes and run sorted render phases against a separate render world → Bevy Render Graph
 - **Repetitive vs creative thought** — Bush's criterion for what to delegate: selection and choice of method stay human, fixed-procedure manipulation goes to the machine → [Repetitive vs Creative Thought](repetitive-vs-creative-thought.md)
+- **Riemann hypothesis** — Riemann's 1859 conjecture that the primes' apparently random placement follows an intricate order; claimed proved 2026-11-20 by Levent Alpöge working with Claude → Riemann Hypothesis
 - **RK3588** — Rockchip's octa-core ARM SoC; the chip in a Turing RK1 node → Turing RK1
 - **Schema** — `AGENTS.md`: the rules that make an agent a disciplined wiki maintainer rather than a chatbot → AGENTS
 - **Seed page** — a stub created because something mentioned it, awaiting a real source → AGENTS §6.2
@@ -78,6 +86,7 @@ Alphabetical. Kept short by design — the concept page holds the real explanati
 - **Trail blazer** — the profession Bush proposed to build trails; his answer to the maintenance-labor problem → [Trail Blazer](trail-blazer.md)
 - **Typed link** — a link carrying a category as well as a target; eleven types are fixed by AGENTS §6.7 → [Typed Links](typed-links.md)
 - **U-Boot** — the open-source bootloader between the SoC ROM and the kernel; owns the environment and reads extlinux → U-Boot
+- **Wildcard query (ECS)** — a query term like `(DockedTo, *)` that matches any relation target; implemented by indexing the pair as a pseudo-component → ECS Relationships
 - **View generation** — producing a new projection of a structure on demand, for whatever question is live → [N-Dimensional Projection Problem](n-dimensional-projection-problem.md)
 - **Zero-touch provisioning** — configuring a machine you never physically touch, mediated by a service processor → Zero-Touch Provisioning
 

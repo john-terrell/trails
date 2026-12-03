@@ -74,6 +74,30 @@ the local text that bear upon Consideration A of the argument"* (§II.C.5.b.4) �
 structure, many useful symbol-structure projections. A topic hub is a hand-built view; a
 search result is a generated one. Neither is the structure itself.
 
+## What this means for "search my documents or summarize them?"
+
+The search-versus-summarize question is usually posed as a retrieval choice. On this
+account it is a **symbol-structuring** choice, and that reframing is what makes the third
+bottleneck visible alongside Bush's *selection* and the pattern doc's *consistency*.
+
+**Summarizing a document is a symbol-structuring operation, not a compression operation.**
+Deciding what to keep, what to link, and what to file where is exactly the work Engelbart's
+team found becoming *"ever conscious and specific"* once the mechanical part got cheap. A
+summary that preserves only prose loses the concept structure; a summary that preserves
+**links and typed relations** keeps it. Two summaries of the same document can differ in
+kind, not just length.
+
+**Searching a document collection assumes the structure is recoverable from the text.** It
+usually is not. The chain runs the other way: *process structuring limits symbol
+structuring, symbol structuring limits concept structuring*. Poor symbol structure caps what
+any retrieval strategy can return, because the relations were never encoded — which is why
+better search over unstructured notes plateaus, and why
+[N-Dimensional Projection Problem](n-dimensional-projection-problem.md) is the deeper version of this objection.
+
+**Practical consequence for this vault:** the choice is not search *or* summarize. It is
+summarize-into-links, then search the linked layer — which is what running [qmd](qmd.md) over
+compiled pages rather than raw chunks amounts to, and what [Typed Links](typed-links.md) adds on top.
+
 ## Criticisms and limits
 
 - **Five types, tentatively.** *"Tentatively we have isolated five such types — although

@@ -68,11 +68,15 @@ qmd get "wiki/concepts/memex.md"             # fetch one doc
 qmd multi-get "wiki/sources/*.md"            # batch fetch by glob
 ```
 
-Agent conventions from AGENTS.md §8 (amended by Schema Proposals #003):
-**probe cheap, escalate only on miss.** Rung 1 is `qmd search -c wiki` (BM25, ~0.1 s);
-`qmd query` is rung 5, reached only when rung 1 misses, because it costs 7–14 s and loads
-~2 GB of models. `index.md` is rung 6 — the map, not the first move. `rg` handles exact
-names, dates and quotes.
+Agent conventions from AGENTS.md §8, **set by measurement on 2026-09-28** rather
+than by intuition. A 25-query benchmark with known-best pages (`wiki/meta/bench/`) ranked
+the backends: `vsearch` F1 **0.640** (best for 15/25) > `query --no-rerank` 0.667 ≈
+`query` 0.733 > `search` **0.260**. So rung 1 is `qmd vsearch`, not `qmd search`; BM25 is
+demoted to known-item lookup, where it won every exact-match query; and `qmd query` is
+rung 5, reached only when rung 1 *and* the topic hubs both fail — it was the best backend
+for 1 query in 25 and turned two perfect vector results into zeros. R@1 is 0.22–0.32 while
+R@5 is 0.72–0.76, so **never trust rank 1**. Full data:
+`wiki/meta/bench/2026-09-28-retrieval-baseline.md`.
 
 Two measured cautions. **Zero BM25 hits means vocabulary mismatch, not absence** —
 "should knowledge trails be shared" returned no BM25 hits at all, yet Contradictions
